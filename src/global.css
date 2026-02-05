@@ -1,0 +1,20 @@
+@import url("https://rsms.me/inter/inter.css");
+
+body {
+  font-family: Inter, sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.inner-border {
+  outline-style: solid;
+  outline-width: 1px;
+  outline-offset: -1px;
+  outline-color: rgb(17 24 39 / 0.12);
+}
+
+.aspect-3\/2 {
+  aspect-ratio: 3 / 2;
+}
